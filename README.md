@@ -19,6 +19,8 @@ An independent study of the AXIS M3006-V network camera. For board `43714 R4`, t
 
 ## Converting your own frames
 
+The camera sensor (OmniVision OV5653) sits under a Bayer filter: a mosaic of colour filters, one per pixel, repeating in 2×2 squares — on this camera in BGGR order (blue, green / green, red). Green appears twice as often because the eye is most sensitive to it. A raw frame therefore stores one 12-bit brightness value per pixel and only one of the three colours at each point; shown as is, it looks like a grey mosaic. A normal colour image is obtained by demosaicing (computing the two missing colours of each point from its neighbours), then white balance, colour matrix, gamma and noise reduction. In the camera this is done by the ARTPEC-4 image processor; for your own raw frames, the first utility below performs a simple demosaic.
+
 The utilities read a local file and write a PNG. Python 3 is required. For a Bayer frame, the width and height must be even. The first example combines four Bayer samples into one RGB pixel. The second converts packed UYVY at full resolution.
 
 ```sh
