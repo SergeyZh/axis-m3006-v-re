@@ -1,0 +1,17 @@
+firmware/
+captures/
+*.bin
+*.ko
+*.elf
+*.pcap
+*.pcapng
+*.sal
+*.pdf
+!/AXIS-M3006-V-components-ru.pdf
+*.pem
+*.key
+*.raw
+*.uyvy
+.venv/
+__pycache__/
+.DS_Store
