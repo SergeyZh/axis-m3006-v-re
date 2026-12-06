@@ -6,9 +6,9 @@
 Независимое исследование сетевой камеры AXIS M3006-V. Для платы `43714 R4` описаны компоненты памяти, Ethernet и PoE. Фотографии показывают обе стороны платы и маркировку корпусов.
 
 - [Отчёт о микросхемах](AXIS-M3006-V-components-ru.md) · [PDF](AXIS-M3006-V-components-ru.pdf) · [Паспорта компонентов](docs/component-sources.md)
-- [Разъём модуля камеры](docs/camera-module-interface.md) · [Периферия](docs/peripherals.md)
-- [Карта официального обновления](docs/firmware-components.md) · [Как запускается проектный Linux](docs/stage1-artpec4.md)
-- [Что даёт проектная прошивка](docs/project-firmware-benefits.md) · [Результаты интеграционной проверки](docs/integration-test-20261129.md)
+- [Разъём модуля камеры](docs/camera-module-interface.md) · [Периферия](docs/peripherals.md) · [M3026-VE и пустые посадочные места](docs/board-m30-comparison.md)
+- [Архитектура штатной загрузки](docs/boot-architecture.md) · [Карта официального обновления](docs/firmware-components.md) · [Происхождение исходников Axis](docs/vendor-source-provenance.md) · [Как запускается проектный Linux](docs/stage1-artpec4.md)
+- [Что даёт проектная прошивка](docs/project-firmware-benefits.md) · [Результаты интеграционной проверки](docs/integration-test-20261129.md) · [Проверка на плате 6 декабря](docs/board-test-20261206.md)
 
 ## Заметки о прошивке и порте
 

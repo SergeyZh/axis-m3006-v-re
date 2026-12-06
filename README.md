@@ -6,9 +6,9 @@
 An independent study of the AXIS M3006-V network camera. For board `43714 R4`, the memory, Ethernet and PoE components are described. The photographs show both sides of the board and the package markings. The documents are currently in Russian.
 
 - [Chip report](AXIS-M3006-V-components-ru.md) · [PDF](AXIS-M3006-V-components-ru.pdf) · [Component datasheets](docs/component-sources.md)
-- [Camera module connector](docs/camera-module-interface.md) · [Peripherals](docs/peripherals.md)
-- [Map of the official update](docs/firmware-components.md) · [How the project Linux starts](docs/stage1-artpec4.md)
-- [What the project firmware offers](docs/project-firmware-benefits.md) · [Integration test results](docs/integration-test-20261129.md)
+- [Camera module connector](docs/camera-module-interface.md) · [Peripherals](docs/peripherals.md) · [M3026-VE and unpopulated footprints](docs/board-m30-comparison.md)
+- [Stock boot architecture](docs/boot-architecture.md) · [Map of the official update](docs/firmware-components.md) · [Axis source provenance](docs/vendor-source-provenance.md) · [How the project Linux starts](docs/stage1-artpec4.md)
+- [What the project firmware offers](docs/project-firmware-benefits.md) · [Integration test results](docs/integration-test-20261129.md) · [6 December board test](docs/board-test-20261206.md)
 
 ## Notes on the firmware and the port
 
